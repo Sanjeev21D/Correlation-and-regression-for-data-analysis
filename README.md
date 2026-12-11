@@ -25,22 +25,22 @@ If $y$ represents the dependent variable and $x$ the independent variable, this 
 1. Compute $\sum X, \sum Y, \sum X^2, \sum Y^2$ and $\sum XY$.
 2. Calculate correlation coefficient by
 
-   $$
+   ```math
    \rho = \frac{N \sum XY - \sum X \sum Y}{\sqrt{N \sum X^2 - (\sum X)^2} \sqrt{N \sum Y^2 - (\sum Y)^2}}
-   $$
+   ```
 
 3. Compute $\bar{X} = \frac{\sum X}{N}$ and $\bar{Y} = \frac{\sum Y}{N}$
 4. Calculate regression coefficient by
 
-   $$
+   ```math
    b_{YX} = \frac{N \sum XY - \sum X \sum Y}{N \sum X^2 - (\sum X)^2}
-   $$
+   ```
 
 5. The regression line $Y$ on $X$ is given by
 
-   $$
+   ```math
    Y = b_{YX}(X - \bar{X}) + \bar{Y}
-   $$
+   ```
 
 6. Plot the given data and the Regression line in a graph.
 
