@@ -90,7 +90,7 @@ The Correlation coefficient is -0.394
 The Regression line Y on X is ::: y = 38.000 + -0.664 (x-32.000)
 ```
 
-<!-- Paste output graph image here -->
+![Regression Plot](output.png)
 
 ## Result
 
